@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Check-In</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2 id="welcomeMsg">Identifying Agent...</h2>
+        <form id="attendanceForm">
+            <input type="hidden" id="name">
+            <input type="hidden" id="team">
+            
+            <div id="status">Please allow GPS access to check in.</div>
+            <button type="submit" id="submitBtn" style="display:none;">Confirm Attendance</button>
+        </form>
+        <p id="responseMsg"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
